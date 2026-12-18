@@ -15,14 +15,14 @@ window.WEDDING_DATA = {
   wedding: {
     dateLabel: "Sunday, 7 March 2027",
     shortDateLabel: "7 March 2027",
-    locationLabel: "Sunstar Palace · Ludhiana",
-    shortLocationLabel: "Sunstar Palace, Ludhiana",
-    weddingISO: "2027-03-07T11:00:00+05:30",
+    locationLabel: "Sunstar Palace · Dirba to Samuran Road",
+    shortLocationLabel: "Sunstar Palace, Dirba to Samuran Road",
+    weddingISO: "2027-03-07T10:00:00+05:30",
   },
 
   venue: {
     name: "Sunstar Palace",
-    address: "Ludhiana, Punjab · Anand Karaj at Gurudwara Sahib (11:00 AM)",
+    address: "Dirba to Samuran Road · Anand Karaj at Gurudwara Sahib (10:00 AM)",
     mapsUrl: "https://maps.app.goo.gl/FrkWsdyM3LDbh4Uz5?g_st=iw",
   },
 
@@ -61,9 +61,9 @@ window.WEDDING_DATA = {
       name: "Anand Karaj & Wedding",
       glyph: "❖",
       date: "7 Mar 2027",
-      time: "11:00 AM",
-      venue: "Anand Karaj at Gurudwara Sahib · Celebrations at Sunstar Palace",
-      note: "Sacred Laavan at 11:00 AM, followed by wedding celebrations at Sunstar Palace.",
+      time: "10:00 AM",
+      venue: "Anand Karaj at Gurudwara Sahib · Celebrations at Sunstar Palace, Dirba to Samuran Road",
+      note: "Sacred Laavan at 10:00 AM, followed by wedding celebrations at Sunstar Palace.",
     },
   ],
 
@@ -71,7 +71,7 @@ window.WEDDING_DATA = {
     "Path Bhog": "2027-03-01T11:00:00+05:30",
     Haldi: "2027-03-03T17:00:00+05:30",
     Jaago: "2027-03-03T19:00:00+05:30",
-    "Anand Karaj & Wedding": "2027-03-07T11:00:00+05:30",
+    "Anand Karaj & Wedding": "2027-03-07T10:00:00+05:30",
   },
 
   images: {
